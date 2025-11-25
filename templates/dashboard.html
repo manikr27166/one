@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: linear-gradient(120deg, #0470dc, #04c8c8, #62ff93);
+            background-size: 300% 300%;
+            height: 100vh;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 360px;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.25);
+            padding: 30px 20px;
+            color: white;
+            backdrop-filter: blur(10px);
+            border-right: 3px solid rgba(255, 255, 255, 0.3);
+            animation: slideIn 0.7s ease-in-out;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 26px;
+            font-weight: 600;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar ul li {
+            margin: 18px 0;
+        }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 17px;
+            display: block;
+            padding: 12px 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+            background: rgba(255, 255, 255, 0.12);
+        }
+        .sidebar ul li a:hover {
+            background: rgba(255, 255, 255, 0.4);
+            transform: scale(1.05);
+        }
+        .sports-btn {
+            background: rgba(0, 0, 0, 0.35);
+            border-left: 5px solid #fff;
+        }
+        .sports-btn:hover {
+            border-left: 5px solid #fffa65;
+        }
+        .log{
+            background-color: red;
+            border-left: 5px solid rgb(184, 239, 45);
+            margin-bottom: 250px;
+        }
+        .del{
+            background-color: red;
+            border-left: 5px solid rgb(184, 239, 45);
+        }
+        .log:hover, .del:hover{
+            border-left: 5px solid #fe1004;
+        }
+        .main-content {
+            margin-left: 260px;
+            width: 100%;
+            padding: 40px;
+            color: white;
+        }
+        .main-content h1 {
+            font-size: 40px;
+            margin-left: 20px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            text-shadow: 0px 2px 5px rgba(0,0,0,0.4);
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            width: 60%;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+        }
+        .card p {
+            font-size: 18px;
+            line-height: 30px;
+        }
+        .li{
+            list-style-type: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>Sports Zone</h2>
+        <p style="text-align:center; margin-bottom:15px; font-size:18px;">{{username}}</p>
+
+        <ul>
+            <li><a class="sports-btn" href="{{url_for('add_sport')}}">Add Favourite Sport</a></li>
+            <li><a class="sports-btn" href="{{url_for('view')}}">View Sports List</a></li>
+            <li><a class="sports-btn" href="{{url_for('updatesport')}}">Update Sports</a></li>
+            <li><a class="sports-btn" href="{{url_for('deletesport')}}">Delete Sport</a></li>
+            <li><a class="log" href="{{url_for('logout')}}">Logout</a></li>
+            <li><a class="del" href="{{url_for('delete')}}">Delete Account</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Favourite Sports Dashboard</h1>
+
+        <div class="card">
+            <p>Manage all your favourite sports using the left menu. You can add, edit, or view your complete list anytime.</p>
+        </div>
+    </div>
+</body>
+
+</html>
+

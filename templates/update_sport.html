@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Update Sport</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #2291e1, #556fed);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        width: 420px;
+        background: rgba(37, 37, 37, 0.25);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(10px);
+        color: #333;
+      }
+
+      .container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #222;
+      }
+
+      label {
+        display: block;
+        margin-left: 5px;
+        margin-bottom: 6px;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      input,textarea{
+        width: 95%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: none;
+        outline: none;
+        background: rgba(255, 255, 255, 0.8);
+        font-size: 15px;
+      }
+      select{
+        width: 99%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: none;
+        outline: none;
+        background: rgba(255, 255, 255, 0.8);
+        font-size: 15px;
+      }
+
+      textarea {
+        height: 80px;
+        resize: none;
+      }
+
+      .btn-group {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      button {
+        width: 48%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      .add-btn {
+        background: #4caf50;
+        color: white;
+        margin-left: 110px;
+      }
+
+      .add-btn:hover {
+        background: #3e8e41;
+      }
+
+      .reset-btn {
+        background: #ff4d4d;
+        color: white;
+      }
+
+      .reset-btn:hover {
+        background: #cc0000;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Update Your Sport</h2>
+
+      <form action="#" method="POST">
+        <label>Sport Name</label>
+        <input type="text" name="update_sport_name" placeholder="Enter sport name" required/>
+
+        <label>Number of Players</label>
+        <input type="number" name="uplayers" placeholder="Eg: 11" required />
+
+        <label>Sport Type</label>
+        <select name="utype" required>
+          <option value="">Select Type</option>
+          <option value="Indoor">Indoor</option>
+          <option value="Outdoor">Outdoor</option>
+          <option value="Both">Both</option>
+        </select>
+
+        <label>Country of Origin</label>
+        <input type="text" name="ucountry" placeholder="Eg: England, India" />
+
+        <label>Description</label>
+        <textarea name="udescription" placeholder="Write about the sport"></textarea>
+
+        <div class="btn-group">
+          <button class="add-btn">Update Sport</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

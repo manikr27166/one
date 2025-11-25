@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Sport</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            height: 97vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+        }
+
+        .container {
+            width: 380px;
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        h2 { 
+            margin-bottom: 20px; 
+            color: #222; 
+        }
+
+        input {
+            width: 90%; 
+            padding: 10px;
+            border: none; 
+            border-radius: 8px;
+            background: rgba(255,255,255,0.85);
+        }
+
+        button {
+            margin-top: 15px; 
+            width: 95%;
+            padding: 12px; 
+            border: none; 
+            border-radius: 8px;
+            font-size: 17px; 
+            cursor: pointer; 
+            font-weight: bold;
+        }
+
+        .delete-btn { 
+            background: #d50000; 
+            color: white; 
+        }
+        .delete-btn:hover { 
+            background: #a30000; 
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Delete Sport</h2>
+
+        <form action="#" method="POST">
+            <input type="text" name="sport_name" placeholder="Enter sport name to delete" required>
+
+            <button class="delete-btn">Delete Sport</button>
+        </form>
+    </div>
+
+</body>
+</html>
